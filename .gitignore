@@ -1,0 +1,11 @@
+# Ignore everything by default.
+*
+
+# Keep directories visible so Git can find allowed files inside them.
+!*/
+
+# Track C++ source files.
+!*.cpp
+
+# Track this ignore file.
+!.gitignore
